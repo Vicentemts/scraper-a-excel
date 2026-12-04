@@ -23,7 +23,7 @@ Python 3.10+ · requests · BeautifulSoup4 · openpyxl · argparse · logging ·
 ## Instalación
 
 ```bash
-git clone https://github.com/vicentemsduoc/scraper-a-excel.git
+git clone https://github.com/Vicentemts/scraper-a-excel.git
 cd scraper-a-excel
 python -m venv .venv
 source .venv/bin/activate        # En Windows: .venv\Scripts\activate
