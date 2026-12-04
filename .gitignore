@@ -1,0 +1,11 @@
+__pycache__/
+*.pyc
+.venv/
+venv/
+.pytest_cache/
+.idea/
+.vscode/
+.DS_Store
+# Los Excel generados no se suben, salvo el de ejemplo
+*.xlsx
+!ejemplos/*.xlsx
